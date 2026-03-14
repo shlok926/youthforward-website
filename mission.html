@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Youth Forward Mission & Vision — Our four pillars and 2030 goals.">
+  <title>Mission & Vision — Youth Forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero { background: var(--off-white); padding: 80px 0 64px; margin-top: 68px; border-bottom: 1px solid var(--border); }
+    .mission-dark { background: var(--navy); }
+    .mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; }
+    .mission-block { background: rgba(255,255,255,0.04); padding: 48px; border: 1px solid rgba(255,255,255,0.08); position: relative; transition: background 0.3s; }
+    .mission-block:hover { background: rgba(26,86,219,0.2); }
+    .mission-block:first-child { border-radius: 20px 0 0 0; }
+    .mission-block:nth-child(2) { border-radius: 0 20px 0 0; }
+    .mission-block:nth-child(3) { border-radius: 0 0 0 20px; }
+    .mission-block:last-child { border-radius: 0 0 20px 0; }
+    .mission-block .num { font-family: var(--font-display); font-size: 64px; font-weight: 700; color: rgba(255,255,255,0.07); position: absolute; top: 24px; right: 32px; }
+    .mission-block h3 { font-size: 22px; color: white; margin-bottom: 12px; }
+    .mission-block p { color: #94a3b8; font-size: 15px; line-height: 1.75; }
+    @media(max-width:900px){ .mission-grid{grid-template-columns:1fr;} .mission-block{border-radius:0 !important;} }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text">Youth<span>Forward</span></div></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a>
+      <a href="mission.html" class="active">Mission</a>
+      <a href="projects.html">Projects</a><a href="blog.html">Blog</a>
+      <a href="events.html">Events</a><a href="contact.html">Contact</a>
+      <a href="join.html" class="nav-cta">Join Us →</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a><a href="about.html" onclick="closeMobile()">About</a>
+    <a href="mission.html" onclick="closeMobile()">Mission</a><a href="projects.html" onclick="closeMobile()">Projects</a>
+    <a href="blog.html" onclick="closeMobile()">Blog</a><a href="events.html" onclick="closeMobile()">Events</a>
+    <a href="contact.html" onclick="closeMobile()">Contact</a>
+    <a href="join.html" onclick="closeMobile()" class="mobile-cta">Join Us →</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container text-center" style="max-width:720px">
+      <div class="section-label">Our Purpose</div>
+      <h1 class="section-title">Mission & Vision</h1>
+      <p class="section-sub">We exist to amplify the power of youth in addressing the world's most pressing challenges — starting today, not tomorrow.</p>
+    </div>
+  </div>
+
+  <!-- PILLARS -->
+  <section class="section mission-dark">
+    <div class="container">
+      <div class="section-label" style="background:rgba(59,130,246,0.15);color:#93c5fd">Our Framework</div>
+      <h2 class="section-title" style="color:white;max-width:520px">Four pillars that guide everything we do</h2>
+      <div class="mission-grid">
+        <div class="mission-block"><div class="num">01</div><h3>🌍 Global Citizenship</h3><p>We believe in a generation of young people who see themselves as citizens of the world — responsible for and connected to communities far beyond their own borders.</p></div>
+        <div class="mission-block"><div class="num">02</div><h3>📚 Education Equity</h3><p>Quality education should not be determined by geography or wealth. We work to bridge learning gaps and open doors that have historically been closed.</p></div>
+        <div class="mission-block"><div class="num">03</div><h3>🤝 Inclusive Leadership</h3><p>True leadership reflects the diversity of the communities it serves. We actively cultivate voices from underrepresented regions, backgrounds, and identities.</p></div>
+        <div class="mission-block"><div class="num">04</div><h3>💡 Systemic Change</h3><p>We don't just address symptoms — we target root causes. Our programs are designed to produce durable, structural change that outlasts any one initiative.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <div class="section-label">Vision 2030</div>
+          <h2 class="section-title">Where we're headed</h2>
+          <p style="color:var(--muted);font-size:17px;line-height:1.8;margin-bottom:28px">By 2030, we envision a global network of 10,000 empowered young leaders actively running social impact programs in every inhabited region of the world.</p>
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div style="background:var(--ice);border-radius:12px;padding:20px 24px">
+              <div style="font-size:24px;font-family:var(--font-display);font-weight:700;color:var(--navy)">10,000</div>
+              <div style="font-size:14px;color:var(--muted)">Young leaders in our network by 2030</div>
+            </div>
+            <div style="background:var(--ice);border-radius:12px;padding:20px 24px">
+              <div style="font-size:24px;font-family:var(--font-display);font-weight:700;color:var(--navy)">100+</div>
+              <div style="font-size:14px;color:var(--muted)">Countries with active Youth Forward chapters</div>
+            </div>
+            <div style="background:var(--ice);border-radius:12px;padding:20px 24px">
+              <div style="font-size:24px;font-family:var(--font-display);font-weight:700;color:var(--navy)">1M+</div>
+              <div style="font-size:14px;color:var(--muted)">Lives meaningfully impacted through our programs</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--off-white);border-radius:20px;padding:48px">
+          <h3 style="font-size:24px;color:var(--navy);margin-bottom:24px">Our Mission Statement</h3>
+          <blockquote style="font-family:var(--font-display);font-size:22px;font-style:italic;color:var(--navy);line-height:1.6;border-left:4px solid var(--blue);padding-left:24px;margin-bottom:28px">
+            "To empower young people worldwide to lead with purpose, act with courage, and build a more just and equitable world."
+          </blockquote>
+          <p style="font-size:15px;color:var(--muted);line-height:1.8">We achieve this through direct programs, education initiatives, global partnerships, and by providing platforms for young voices to be heard at the highest levels.</p>
+          <div style="margin-top:28px"><a href="join.html" class="btn btn-primary">Join Our Mission →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text" style="color:white">Youth<span>Forward</span></div></a><p>A youth-led initiative driving social change, expanding education access, and building global engagement.</p><div class="social-links"><a class="social-btn" href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a><a class="social-btn" href="#">▶️</a></div></div>
+        <div><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="mission.html">Mission & Vision</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div><h5>Get Involved</h5><ul><li><a href="join.html">Join Us</a></li><li><a href="events.html">Events</a></li><li><a href="join.html">Volunteer</a></li><li><a href="join.html">Partner With Us</a></li></ul></div>
+        <div><h5>Contact</h5><ul><li><a href="contact.html">Contact Form</a></li><li><a href="mailto:hello@youthforward.org">hello@youthforward.org</a></li><li><a href="contact.html">Press</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Youth Forward Global Initiative. All rights reserved.</p><p>Built with purpose. Powered by youth.</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

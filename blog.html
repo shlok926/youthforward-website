@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Youth Forward Blog — Articles on education, advocacy, leadership and global engagement.">
+  <title>Blog — Youth Forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero { background: var(--off-white); padding: 80px 0 64px; margin-top: 68px; border-bottom: 1px solid var(--border); }
+    .blog-card { cursor: pointer; }
+    .blog-img { background: linear-gradient(135deg, var(--ice), #dbeafe); border-radius: 12px; aspect-ratio: 16/9; overflow: hidden; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; font-size: 48px; }
+    .blog-meta { font-size: 13px; color: var(--muted); margin-bottom: 10px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .blog-card h3 { font-size: 20px; color: var(--navy); margin-bottom: 10px; }
+    .blog-card p { font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
+    .read-more { color: var(--blue); font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+    .read-more::after { content: '→'; transition: transform 0.2s; }
+    .blog-card:hover .read-more::after { transform: translateX(4px); }
+    .filter-btn { padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; background: var(--off-white); color: var(--muted); transition: all 0.2s; font-family: var(--font-body); }
+    .filter-btn.active, .filter-btn:hover { background: var(--ice); color: var(--blue); }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text">Youth<span>Forward</span></div></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="mission.html">Mission</a>
+      <a href="projects.html">Projects</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="events.html">Events</a><a href="contact.html">Contact</a>
+      <a href="join.html" class="nav-cta">Join Us →</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a><a href="about.html" onclick="closeMobile()">About</a>
+    <a href="mission.html" onclick="closeMobile()">Mission</a><a href="projects.html" onclick="closeMobile()">Projects</a>
+    <a href="blog.html" onclick="closeMobile()">Blog</a><a href="events.html" onclick="closeMobile()">Events</a>
+    <a href="contact.html" onclick="closeMobile()">Contact</a>
+    <a href="join.html" onclick="closeMobile()" class="mobile-cta">Join Us →</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px">
+        <div>
+          <div class="section-label">Insights</div>
+          <h1 class="section-title" style="margin-bottom:0">Blog & Articles</h1>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Education</button>
+          <button class="filter-btn">Advocacy</button>
+          <button class="filter-btn">Leadership</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <!-- Featured -->
+      <div style="background:var(--off-white);border-radius:20px;padding:48px;margin-bottom:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center">
+        <div>
+          <div style="display:flex;gap:10px;margin-bottom:16px">
+            <span class="badge badge-blue">Featured</span>
+            <span class="badge badge-gold">Education</span>
+          </div>
+          <h2 style="font-size:clamp(22px,3vw,30px);color:var(--navy);margin-bottom:16px">How Youth-Led Education Programs Are Closing the Digital Divide</h2>
+          <p style="color:var(--muted);font-size:15px;margin-bottom:20px;line-height:1.8">Across three continents, young organizers are running after-school coding clubs, digital literacy workshops, and tech mentorship programs that are reshaping who gets to participate in the digital economy...</p>
+          <div class="blog-meta"><span>📅 March 2025</span><span>👤 Amara Diallo</span><span>⏱ 8 min read</span></div>
+          <a href="#" class="read-more" style="margin-top:16px">Read Article</a>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--navy),#1e3a6e);border-radius:16px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;font-size:80px">📚</div>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid-3">
+        <div class="card blog-card">
+          <div class="blog-img">🌍</div>
+          <div class="blog-meta"><span>📅 Feb 2025</span><span>⏱ 6 min</span></div>
+          <h3>The Rise of Youth Diplomacy: Young People at the UN</h3>
+          <p>A new wave of youth delegates is reshaping global governance conversations at international institutions long dominated by career diplomats.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="card blog-card">
+          <div class="blog-img">💡</div>
+          <div class="blog-meta"><span>📅 Jan 2025</span><span>⏱ 5 min</span></div>
+          <h3>5 Skills Every Young Social Entrepreneur Needs in 2025</h3>
+          <p>From systems thinking to community co-design, these are the capabilities that separate impactful changemakers from well-intentioned beginners.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="card blog-card">
+          <div class="blog-img">🤝</div>
+          <div class="blog-meta"><span>📅 Dec 2024</span><span>⏱ 7 min</span></div>
+          <h3>Building Coalitions Across Borders: A Youth Organizer's Guide</h3>
+          <p>Cross-border collaboration is hard. Here's what we've learned after two years of running programs in six different countries.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="card blog-card">
+          <div class="blog-img">🌱</div>
+          <div class="blog-meta"><span>📅 Nov 2024</span><span>⏱ 4 min</span></div>
+          <h3>Climate Activism After COP29: What Young Leaders Must Do Next</h3>
+          <p>The pledges were made. Now comes accountability. Here's how youth climate advocates can hold governments and corporations to their word.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="card blog-card">
+          <div class="blog-img">🧠</div>
+          <div class="blog-meta"><span>📅 Oct 2024</span><span>⏱ 6 min</span></div>
+          <h3>Mental Health in Youth Activism: Breaking the "Hustle" Culture</h3>
+          <p>Burnout is endemic in activist spaces. We talk to five young leaders about how they protect their wellbeing while staying committed to their causes.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="card blog-card">
+          <div class="blog-img">🏆</div>
+          <div class="blog-meta"><span>📅 Sep 2024</span><span>⏱ 3 min</span></div>
+          <h3>Youth Forward Wins Global Education Innovation Award</h3>
+          <p>We're honored to receive recognition from the International Education Partnership for our EduReach program's impact in Sub-Saharan Africa.</p>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text" style="color:white">Youth<span>Forward</span></div></a><p>A youth-led initiative driving social change, expanding education access, and building global engagement.</p><div class="social-links"><a class="social-btn" href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a><a class="social-btn" href="#">▶️</a></div></div>
+        <div><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="mission.html">Mission & Vision</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div><h5>Get Involved</h5><ul><li><a href="join.html">Join Us</a></li><li><a href="events.html">Events</a></li><li><a href="join.html">Volunteer</a></li><li><a href="join.html">Partner With Us</a></li></ul></div>
+        <div><h5>Contact</h5><ul><li><a href="contact.html">Contact Form</a></li><li><a href="mailto:hello@youthforward.org">hello@youthforward.org</a></li><li><a href="contact.html">Press</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Youth Forward Global Initiative. All rights reserved.</p><p>Built with purpose. Powered by youth.</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

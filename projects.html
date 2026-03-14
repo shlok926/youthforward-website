@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Youth Forward Projects — Our initiatives in education, advocacy, environment and more.">
+  <title>Projects — Youth Forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .page-hero { background: var(--off-white); padding: 80px 0 64px; margin-top: 68px; border-bottom: 1px solid var(--border); }
+    .project-card { border-radius: 16px; overflow: hidden; background: white; border: 1px solid var(--border); transition: all 0.3s; }
+    .project-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .project-header { background: linear-gradient(135deg, var(--navy), #1e3a6e); padding: 32px; position: relative; overflow: hidden; min-height: 140px; display: flex; align-items: flex-end; }
+    .project-header::before { content: attr(data-icon); position: absolute; top: 16px; right: 20px; font-size: 56px; opacity: 0.15; }
+    .project-tag { background: rgba(59,130,246,0.3); color: #93c5fd; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
+    .project-body { padding: 28px; }
+    .project-body h3 { font-size: 20px; color: var(--navy); margin-bottom: 10px; }
+    .project-body p { font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 20px; }
+    .project-meta { display: flex; gap: 16px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text">Youth<span>Forward</span></div></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="mission.html">Mission</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="blog.html">Blog</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+      <a href="join.html" class="nav-cta">Join Us →</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a><a href="about.html" onclick="closeMobile()">About</a>
+    <a href="mission.html" onclick="closeMobile()">Mission</a><a href="projects.html" onclick="closeMobile()">Projects</a>
+    <a href="blog.html" onclick="closeMobile()">Blog</a><a href="events.html" onclick="closeMobile()">Events</a>
+    <a href="contact.html" onclick="closeMobile()">Contact</a>
+    <a href="join.html" onclick="closeMobile()" class="mobile-cta">Join Us →</a>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="section-label">Initiatives</div>
+      <h1 class="section-title">Our Projects</h1>
+      <p class="section-sub">From education to environmental action — our programs address the challenges that matter most to communities around the world.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="project-card">
+          <div class="project-header" data-icon="📖"><span class="project-tag">Education</span></div>
+          <div class="project-body">
+            <h3>Project EduReach</h3>
+            <p>Delivering free digital literacy and STEM workshops to students in low-income communities across 8 countries in Africa, Asia, and Latin America.</p>
+            <div class="project-meta"><span>🌍 8 Countries</span><span>👥 2,000+ Students</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-green">Active</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header" data-icon="🏛️"><span class="project-tag">Advocacy</span></div>
+          <div class="project-body">
+            <h3>Youth Policy Lab</h3>
+            <p>Training young advocates to participate in local and national policy processes, with structured mentorship from policymakers and civil society leaders.</p>
+            <div class="project-meta"><span>🌍 12 Countries</span><span>👥 85 Participants</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-green">Active</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header" data-icon="🌱"><span class="project-tag">Environment</span></div>
+          <div class="project-body">
+            <h3>Green Youth Action</h3>
+            <p>Empowering youth environmental activists with research tools, media training, and direct connections to international climate policy forums.</p>
+            <div class="project-meta"><span>🌍 6 Countries</span><span>👥 150 Activists</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-gold">Expanding</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header" data-icon="🎨"><span class="project-tag">Arts & Culture</span></div>
+          <div class="project-body">
+            <h3>Cultural Bridges</h3>
+            <p>An exchange program pairing youth artists, musicians, and storytellers across different cultures to create collaborative works promoting mutual understanding.</p>
+            <div class="project-meta"><span>🌍 10 Countries</span><span>👥 60 Creatives</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-green">Active</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header" data-icon="💼"><span class="project-tag">Economic</span></div>
+          <div class="project-body">
+            <h3>EntrepreNation</h3>
+            <p>Supporting young entrepreneurs from developing economies with seed funding, mentorship, and access to global markets through our partner network.</p>
+            <div class="project-meta"><span>🌍 5 Countries</span><span>💰 $45K Disbursed</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-blue">Pilot Phase</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header" data-icon="🧠"><span class="project-tag">Mental Health</span></div>
+          <div class="project-body">
+            <h3>MindSpace Youth</h3>
+            <p>Destigmatizing mental health among youth through peer-led support circles, educational workshops, and digital resources tailored for young people globally.</p>
+            <div class="project-meta"><span>🌍 4 Countries</span><span>👥 300 Supported</span></div>
+            <div class="divider"></div>
+            <span class="badge badge-gold">Launching</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:56px;padding:48px;background:var(--ice);border-radius:20px">
+        <h3 style="font-size:26px;color:var(--navy);margin-bottom:12px">Have a project idea?</h3>
+        <p style="color:var(--muted);margin-bottom:24px;font-size:16px">We're always looking for new initiatives to support. Share your idea with us.</p>
+        <a href="contact.html" class="btn btn-primary">Pitch Your Idea →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text" style="color:white">Youth<span>Forward</span></div></a><p>A youth-led initiative driving social change, expanding education access, and building global engagement.</p><div class="social-links"><a class="social-btn" href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a><a class="social-btn" href="#">▶️</a></div></div>
+        <div><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="mission.html">Mission & Vision</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div><h5>Get Involved</h5><ul><li><a href="join.html">Join Us</a></li><li><a href="events.html">Events</a></li><li><a href="join.html">Volunteer</a></li><li><a href="join.html">Partner With Us</a></li></ul></div>
+        <div><h5>Contact</h5><ul><li><a href="contact.html">Contact Form</a></li><li><a href="mailto:hello@youthforward.org">hello@youthforward.org</a></li><li><a href="contact.html">Press</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Youth Forward Global Initiative. All rights reserved.</p><p>Built with purpose. Powered by youth.</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

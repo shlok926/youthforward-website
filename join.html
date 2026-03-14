@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Youth Forward — Apply as a member, volunteer, fellow, or partner.">
+  <title>Join Us — Youth Forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .join-hero { background: linear-gradient(135deg, var(--navy), #1e3a6e); border-radius: 24px; padding: 64px; color: white; margin-bottom: 48px; position: relative; overflow: hidden; margin-top: 96px; }
+    .join-hero::before { content: '✦'; font-size: 300px; position: absolute; right: -40px; bottom: -80px; opacity: 0.03; }
+    .join-hero h1 { font-size: clamp(32px,5vw,52px); margin-bottom: 16px; color: white; }
+    .join-hero p { color: #94a3b8; font-size: 18px; max-width: 540px; }
+    .roles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 48px; }
+    .role-card { border: 2px solid var(--border); border-radius: 14px; padding: 24px; cursor: pointer; transition: all 0.2s; position: relative; background: white; }
+    .role-card.selected { border-color: var(--blue); background: var(--ice); }
+    .role-card .role-icon { font-size: 32px; margin-bottom: 12px; }
+    .role-card h4 { font-size: 16px; color: var(--navy); margin-bottom: 6px; }
+    .role-card p { font-size: 13px; color: var(--muted); }
+    .role-check { position: absolute; top: 14px; right: 14px; width: 22px; height: 22px; background: var(--blue); border-radius: 50%; display: none; align-items: center; justify-content: center; color: white; font-size: 12px; }
+    .role-card.selected .role-check { display: flex; }
+    @media(max-width:900px){ .roles-grid{grid-template-columns:1fr 1fr;} .join-hero{padding:40px 28px;} }
+    @media(max-width:600px){ .roles-grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text">Youth<span>Forward</span></div></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="mission.html">Mission</a>
+      <a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+      <a href="join.html" class="nav-cta active" style="background:var(--navy)!important">Join Us →</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a><a href="about.html" onclick="closeMobile()">About</a>
+    <a href="mission.html" onclick="closeMobile()">Mission</a><a href="projects.html" onclick="closeMobile()">Projects</a>
+    <a href="blog.html" onclick="closeMobile()">Blog</a><a href="events.html" onclick="closeMobile()">Events</a>
+    <a href="contact.html" onclick="closeMobile()">Contact</a>
+    <a href="join.html" onclick="closeMobile()" class="mobile-cta">Join Us →</a>
+  </div>
+
+  <div style="height:68px"></div>
+
+  <section class="section" style="padding-top:32px">
+    <div class="container">
+      <div class="join-hero">
+        <h1>Join Youth Forward</h1>
+        <p>Apply to become a member, volunteer, fellow, or partner. We're always looking for driven young people who want to create real change.</p>
+      </div>
+
+      <h3 style="font-size:20px;color:var(--navy);margin-bottom:20px">I want to join as a...</h3>
+      <div class="roles-grid">
+        <div class="role-card selected" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">👤</div>
+          <h4>General Member</h4>
+          <p>Access our network, events, and resources. Perfect for those just starting their journey.</p>
+        </div>
+        <div class="role-card" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">🤝</div>
+          <h4>Volunteer</h4>
+          <p>Dedicate time to a specific project. Flexible commitment, real impact.</p>
+        </div>
+        <div class="role-card" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">🎓</div>
+          <h4>Fellow</h4>
+          <p>Apply for our competitive fellowship. Mentorship, funding, and a platform.</p>
+        </div>
+        <div class="role-card" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">💼</div>
+          <h4>Partner Organization</h4>
+          <p>Collaborate on programs, events, or funding. For NGOs, universities, and companies.</p>
+        </div>
+        <div class="role-card" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">🌍</div>
+          <h4>Chapter Leader</h4>
+          <p>Start a Youth Forward chapter at your school, university, or city.</p>
+        </div>
+        <div class="role-card" onclick="selectRole(this)">
+          <div class="role-check">✓</div>
+          <div class="role-icon">🧑‍🏫</div>
+          <h4>Mentor / Advisor</h4>
+          <p>Share your expertise with our members. Monthly commitment, lasting influence.</p>
+        </div>
+      </div>
+
+      <div class="form-card" style="max-width:680px">
+        <h3 style="font-size:22px;color:var(--navy);margin-bottom:28px">Application Form</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name *</label><input type="text" placeholder="Jane"></div>
+          <div class="form-group"><label>Last Name *</label><input type="text" placeholder="Doe"></div>
+        </div>
+        <div class="form-group"><label>Email Address *</label><input type="email" placeholder="jane@email.com"></div>
+        <div class="form-row">
+          <div class="form-group"><label>Age *</label><input type="number" placeholder="22" min="13" max="35"></div>
+          <div class="form-group"><label>Country *</label><input type="text" placeholder="Nigeria"></div>
+        </div>
+        <div class="form-group"><label>Current Occupation</label>
+          <select>
+            <option>High School Student</option>
+            <option>University Student</option>
+            <option>Recent Graduate</option>
+            <option>Working Professional</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Why do you want to join Youth Forward? *</label><textarea placeholder="Share your motivation, relevant experience, and what you hope to contribute or gain..."></textarea></div>
+        <div class="form-group"><label>Links (LinkedIn, Portfolio, Website)</label><input type="url" placeholder="https://..."></div>
+        <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:24px">
+          <input type="checkbox" id="agree" style="width:auto;margin-top:3px;flex-shrink:0">
+          <label for="agree" style="font-weight:400;font-size:14px;color:var(--muted);cursor:pointer;letter-spacing:0">I agree to Youth Forward's community guidelines and understand that membership involves active participation.</label>
+        </div>
+        <button class="form-submit" onclick="submitForm('joinMsg')">Submit Application →</button>
+        <div id="joinMsg" class="success-msg">🎉 Your application has been submitted! We review on a rolling basis and will be in touch within 2 weeks.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="nav-logo" href="index.html"><div class="logo-mark">Y</div><div class="logo-text" style="color:white">Youth<span>Forward</span></div></a><p>A youth-led initiative driving social change, expanding education access, and building global engagement.</p><div class="social-links"><a class="social-btn" href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a><a class="social-btn" href="#">▶️</a></div></div>
+        <div><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="mission.html">Mission & Vision</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div><h5>Get Involved</h5><ul><li><a href="join.html">Join Us</a></li><li><a href="events.html">Events</a></li><li><a href="join.html">Volunteer</a></li><li><a href="join.html">Partner With Us</a></li></ul></div>
+        <div><h5>Contact</h5><ul><li><a href="contact.html">Contact Form</a></li><li><a href="mailto:hello@youthforward.org">hello@youthforward.org</a></li><li><a href="contact.html">Press</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Youth Forward Global Initiative. All rights reserved.</p><p>Built with purpose. Powered by youth.</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
