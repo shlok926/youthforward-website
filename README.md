@@ -9,7 +9,7 @@
 
 > **A professional website for Youth Forward — a youth-led initiative driving social change, expanding access to education, and building global engagement among the next generation of leaders.**
 
-🔗 **Live Website:** [youthforward.netlify.app](https://youthforward.netlify.app)
+🔗 **Live Website:** [shlok926.github.io/youthforward-website](https://shlok926.github.io/youthforward-website)
 
 ---
 
@@ -62,11 +62,11 @@ git clone https://github.com/yourusername/youthforward-website.git
 open index.html
 ```
 
-### Deploy on Netlify (Free)
-1. Go to [netlify.com](https://netlify.com) → Sign Up
-2. Dashboard → **"Add new site"** → **"Deploy manually"**
-3. Drag & drop the `youthforward/` folder
-4. ✅ Live at `https://yoursite.netlify.app`
+### Deploy on GitHub Pages (Free)
+1. Push code to GitHub repository
+2. Go to **Settings → Pages**
+3. Branch → **main** → **/ (root)** → Save
+4. ✅ Live at `https://shlok926.github.io/youthforward-website`
 
 ### Connect Real Email (Free)
 1. Go to [formspree.io](https://formspree.io) → Create account
@@ -165,11 +165,11 @@ Contributions are welcome! If you'd like to add a feature or fix a bug:
 ## 📞 Contact
 
 **Youth Forward Global Initiative**
-- 🌐 Website: [youthforward.netlify.app](https://youthforward.netlify.app)
+- 🌐 Website: [shlok926.github.io/youthforward-website](https://shlok926.github.io/youthforward-website)
 - 📧 Email: hello@youthforward.org
 - 🐦 Twitter: @YouthForwardGlobal
 
 ---
 
-<p align="center">Built with ❤️ by Youth Forward Team</p>
+<p align="center">Built with ❤️ by <strong>Shlok</strong></p>
 <p align="center">Powered by Youth. Driven by Purpose.</p>
